@@ -1,8 +1,8 @@
 while True:
-    print("\n===Inventory Menu===")
+    print("\nInventory Menu")
     print("1. Add Item")
     print("2. View Items")
-    print("3. Update Item")
+    print("3. Update Item Quantity")
     print("4. Delete Item")
     print("5. Exit Menu")
 
@@ -29,7 +29,7 @@ while True:
             print("No Records found.")
     
     elif choice == "3":
-        name = input("Enter Item name to update: ")
+        name = input("Enter Item name to update Quantity: ")
         try:
             with open("List.txt", "r") as file:
                 records = file.readlines()
